@@ -1,11 +1,11 @@
 # Japanese Sweets Image Classifier - Frontend (Kinoko vs Takenoko)
 
 [![Backend Repo](https://img.shields.io/badge/Backend%20Repo-GitHub-blue?logo=github)](https://github.com/sylfort/yolo-chimera) <!-- Update link if backend repo is different -->
-[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](http://yolo-1403983084.ap-northeast-1.elb.amazonaws.com/)
+[![Live Demo](https://img.shields.io/badge/Live-Demo-brightgreen)](http://43.207.54.206/))
 
 This repository contains the Vue.js frontend for the Japanese Sweets Image Classifier project. It provides the user interface for uploading images, viewing detection results, checking the overall "popularity" leaderboard, and supports both English and Japanese languages.
 
-[View the Live Demo](http://yolo-1403983084.ap-northeast-1.elb.amazonaws.com/)
+[View the Live Demo](http://43.207.54.206/)
 
 ## Overview
 
